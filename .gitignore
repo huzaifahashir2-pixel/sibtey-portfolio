@@ -1,4 +1,38 @@
+# Build and runtime
 .next
-node_modules
 out
+node_modules
+*.swp
+*.swo
+
+# Environment variables
 .env
+.env.local
+.env.*.local
+.env.production.local
+
+# IDE and Editor
+.vscode
+.idea
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Misc
+*.pem
+.cache
+.turbo
